@@ -12,7 +12,6 @@ Trabalho com Excel, SQL, Python e Power BI, e também com desenvolvimento web, c
 ## Outros projetos
 
 - **[ResolucaoDeExercicio-CursoEmVideo](https://github.com/deysebeatriz/ResolucaoDeExercicio-CursoEmVideo)** — exercícios de Python 3 do Curso em Vídeo
-- **[data-structure-in-C](https://github.com/deysebeatriz/data-structure-in-C)** — estrutura de dados em C
 - **[Bikcraft](https://github.com/deysebeatriz/Bikcraft)** — site institucional em HTML5 e CSS3
 - **[RendaSeguros](https://github.com/deysebeatriz/RendaSeguros)** — landing page institucional em HTML5 e CSS3
 - **[blogAndroid](https://github.com/deysebeatriz/blogAndroid)** e **[projeto_cordel_efeito_parallax](https://github.com/deysebeatriz/projeto_cordel_efeito_parallax)** — projetos de HTML5 e CSS3 do Curso em Vídeo
