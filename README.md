@@ -2,15 +2,11 @@
 
 Trabalho com Excel, SQL, Python e Power BI, e também com desenvolvimento web, chatbots e prototipação. Aqui estão os projetos que venho construindo nessas frentes.
 
-<div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=deysebeatriz&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deysebeatriz&layout=compact&langs_count=7&theme=radical"/>
-</div>
-
 ## Projetos em destaque
 
 - **[Curso-SQL-Dev-Aprender](https://github.com/deysebeatriz/Curso-SQL-Dev-Aprender)** — estudos de SQL com a base AdventureWorks2017: scripts das aulas e desafios resolvidos
 - **[chatbot_com_RASAbot](https://github.com/deysebeatriz/chatbot_com_RASAbot)** — chatbot de FAQ sobre o programa TIC em Trilhas, feito com Rasa e Python na Trilha para ELAS (2025)
+- **[Voa AM](https://github.com/julialdoce/voa-am)** — plataforma EdTech gamificada feita em grupo na faculdade, com dashboard de desempenho dos alunos por disciplina e recomendações adaptativas
 - **[RoboGuia](https://github.com/deysebeatriz/Roboguia)** — protótipo (MVP) de assistente inclusivo para pessoas com deficiência visual, apresentado na Inov@tech 2025 · [app](https://app-roboguia.figma.site)
 
 ## Outros projetos
